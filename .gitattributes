@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Treat cache model dumps as binary (no EOL normalization)
+*.dat -text
