@@ -584,6 +584,8 @@ model=model_24557
 
 [idkit_127]
 bodypart=11
+recol1s=43072
+recol1d=6575
 model=model_176
 
 [idkit_128]
@@ -738,6 +740,8 @@ model=model_24554
 
 [idkit_162]
 bodypart=11
+recol1s=43072
+recol1d=6575
 model=model_24554
 
 [idkit_163]
@@ -746,6 +750,10 @@ model=model_24555
 
 [idkit_164]
 bodypart=11
+recol1s=43072
+recol1d=6575
+recol2s=43053
+recol2d=6565
 model=model_24555
 
 [idkit_165]
@@ -754,6 +762,10 @@ model=model_24556
 
 [idkit_166]
 bodypart=11
+recol1s=43072
+recol1d=6575
+recol2s=43053
+recol2d=6565
 model=model_24556
 
 [idkit_167]
@@ -762,6 +774,10 @@ model=model_24557
 
 [idkit_168]
 bodypart=11
+recol1s=43072
+recol1d=6575
+recol2s=43053
+recol2d=6565
 model=model_24557
 
 [idkit_169]
